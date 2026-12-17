@@ -2,7 +2,7 @@
 
 Mod Shelves sorts mods into virtual folders in Penumbra’s **Mods** tab. It keeps your mod files in place and leaves collections, priorities and enabled states unchanged.
 
-**By BlackcodeDotExe · Version 1.4.0 · Dalamud API 15 · Requires Penumbra**
+**By BlackcodeDotExe · Version 1.5.0 · Dalamud API 15 · Requires Penumbra**
 
 This build is experimental. The sorting rules have been tested with sample mods. In-game testing is still pending. Back up your Penumbra configuration before applying changes.
 
@@ -73,3 +73,11 @@ Enable Penumbra, type `/shelves` and finish or discard any pending preview. Sele
 The export reads the full installed library without moving mods. It includes names, authors, tags, virtual folders, Changed Items, equipment slots, recognized game paths, body hints, estimated fit, suggested categories and review flags. A warning indicates missing or unreadable data. Options may include disabled choices. Compatibility estimates can be wrong.
 
 Descriptions are optional. No assets, local replacement destinations, account records or character lists are collected. Names, tags, custom folders and descriptions can still contain identifying text. Review the JSON before sharing it. Share only the report, never the entire configuration folder or shelves.json. The plugin does not upload reports.
+
+## Preview new matches in 1.5
+
+Open `/shelves` and choose **Preview new matches**. This scans the root and existing folders, even with the regular include-folders option off. It shows only mods that the previous rules would send to Review and the new rules can place. It compares rules during the scan, so no previous export is required. **Rescan Review** still targets only the Organized/Review folder.
+
+Folders marked Archive, Archived or Pre-Dawntrail are excluded by default. Check **Include archived and pre-Dawntrail folders** to include them. Selected mods move to Organized when you apply, leaving their old folder structure. Uncheck any rows you want to keep in place. Review every page before applying.
+
+The new rules use English Changed Items labels, existing folder hints and mod metadata. They recognize face sculpts, face paint, facial hair, skeleton and physics changes, scaling, combat actions, idles, dances, props and other categories. A mod can replace a dance or minion while serving a different purpose. Treat these suggestions as estimates. The export and all classification run locally.
