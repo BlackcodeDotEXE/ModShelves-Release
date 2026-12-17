@@ -2,7 +2,7 @@
 
 Mod Shelves sorts mods into virtual folders in Penumbra’s **Mods** tab. It keeps your mod files in place and leaves collections, priorities and enabled states unchanged.
 
-**By BlackcodeDotExe · Version 1.3.0 · Dalamud API 15 · Requires Penumbra**
+**By BlackcodeDotExe · Version 1.4.0 · Dalamud API 15 · Requires Penumbra**
 
 This build is experimental. The sorting rules have been tested with sample mods. In-game testing is still pending. Back up your Penumbra configuration before applying changes.
 
@@ -65,3 +65,11 @@ Open `/shelves` and select **Rescan Review** to preview new matches in **Organiz
 Mod Shelves matches Penumbra’s Changed Items names to the game’s equipment slots. A top and legs together go to **Gear → Male, Female, Unisex or Uncertain → Complete Outfits**, even with accessories. A top with a necklace stays in Tops. A necklace alone goes to Accessories → Necklaces. Other combinations of clothing slots stay in Outfits.
 
 The scan includes disabled options. Different options may replace different slots. Item names alone cannot reliably identify a body type, so use the preview buttons for uncertain fits. Unmatched names, unavailable item data and language differences can limit detection. The plugin still uses file paths, tags and names.
+
+## Export your library in 1.4
+
+Enable Penumbra, type `/shelves` and finish or discard any pending preview. Select **Export Mod Library**. Leave Mod Shelves loaded until the count finishes, then choose **Open Export Folder**. The latest report is named `ModShelves-Library-<timestamp>.json`. Each export creates a separate file in the plugin configuration folder. Delete old reports when you no longer need them.
+
+The export reads the full installed library without moving mods. It includes names, authors, tags, virtual folders, Changed Items, equipment slots, recognized game paths, body hints, estimated fit, suggested categories and review flags. A warning indicates missing or unreadable data. Options may include disabled choices. Compatibility estimates can be wrong.
+
+Descriptions are optional. No assets, local replacement destinations, account records or character lists are collected. Names, tags, custom folders and descriptions can still contain identifying text. Review the JSON before sharing it. Share only the report, never the entire configuration folder or shelves.json. The plugin does not upload reports.
