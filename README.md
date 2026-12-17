@@ -2,7 +2,7 @@
 
 Mod Shelves sorts mods into virtual folders in Penumbra’s **Mods** tab. It keeps your mod files in place and leaves collections, priorities and enabled states unchanged.
 
-**By BlackcodeDotExe · Version 1.6.1 · Dalamud API 15 · Requires Penumbra**
+**By BlackcodeDotExe · Version 1.7.0 · Dalamud API 15 · Requires Penumbra**
 
 This build is experimental. The sorting rules have been tested with sample mods. In-game testing is still pending. Back up your Penumbra configuration before applying changes.
 
@@ -43,6 +43,12 @@ Archives and pre-Dawntrail folders stay protected unless you include them.
 Search by mod or folder name. **Select shown** and **Uncheck shown** affect only the filtered list. If checked mods are hidden, click **Show selected** before moving them.
 
 Your successful manual choices are saved locally for that mod in that library. Renaming the mod or changing its directory can break the match. Choose **Undo & settings** to forget all saved choices without moving files.
+
+## Body type detection
+
+Mod Shelves reads Penumbra’s current and legacy mod formats. It looks for male and female model targets across all options. When model and texture evidence is missing, it can use body names, option labels, descriptions and a small set of known releases. Unisex means the mod appears to cover both body types across its options. Results are estimates, especially for conversions and shared textures. All detection runs locally.
+
+To retry mods already in Uncertain, choose **Mods that need a category** and **Scan mods**. Mods with newly resolved destinations start checked. To check loose mods and other folders too, choose **All mods**. Review the moves before applying. Saved manual choices still take priority.
 
 ## Other tabs
 
