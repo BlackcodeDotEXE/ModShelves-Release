@@ -1,0 +1,23 @@
+[
+  {
+    "Author": "ModShelves",
+    "Name": "Mod Shelves",
+    "InternalName": "ModShelves",
+    "AssemblyVersion": "1.1.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Punchline": "Organize Penumbra mods by type.",
+    "Description": "Use /shelves to preview, sort, watch imports and undo folder changes.",
+    "LoadPriority": 0,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/BlackcodeDotEXE/ModShelves-Release/main/ModShelves.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/BlackcodeDotEXE/ModShelves-Release/main/ModShelves.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/BlackcodeDotEXE/ModShelves-Release/main/ModShelves.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "Tags": [
+      "penumbra",
+      "organization"
+    ]
+  }
+]

@@ -1,1 +1,49 @@
-# ModShelves-Release
+# Mod Shelves
+
+Mod Shelves sorts mods into virtual folders in Penumbra’s **Mods** tab. It keeps your mod files in place and leaves collections, priorities and enabled states unchanged.
+
+**Version 1.1.0 · Dalamud API 15 · Requires Penumbra**
+
+This build is experimental. The sorting rules have been tested with sample mods. In-game testing is still pending. Back up your Penumbra configuration before applying changes.
+
+## Install through Dalamud
+
+1. Enable Penumbra. If you previously used a development copy of Mod Shelves, disable it first.
+2. Open `/xlsettings` and go to **Experimental → Custom Plugin Repositories**.
+3. Paste the URL below, click **+**, enable the entry and save.
+4. Open `/xlplugins`, refresh the list, search for **Mod Shelves** and click **Install**.
+5. Type `/shelves` to open the organizer.
+
+```text
+https://raw.githubusercontent.com/BlackcodeDotEXE/ModShelves-Release/main/repo.json
+```
+
+Keep the repository enabled for future updates through Dalamud. If you previously added the local repository at `127.0.0.1:48763`, disable that entry.
+
+## Sort your library
+
+Choose **Preview** to see each mod’s current and proposed folder. By default, the preview skips mods already in folders. Select **Include mods already in folders in manual preview** only if you want to reorganize custom folders too.
+
+Review each page, then choose **Apply preview** or **Discard**. Leave the plugin running until the remaining count reaches zero. Open Penumbra and look under **Organized** for your folders.
+
+| Folder | Examples |
+| --- | --- |
+| Character | Hair, Eyes, Makeup, Tattoos, Body |
+| Gear | Tops, Legs, Feet, Weapons, Outfits |
+| Accessories | Earrings, Necklaces, Bracelets, Rings |
+| Motion | Dances, Emotes, Animations |
+| Effects, Audio, Interface | VFX, Sounds, UI |
+| World, Creatures | Housing, Mounts, Minions |
+| Review | Mixed, Unknown |
+
+Mod Shelves checks game file replacements and swaps across mod options, including disabled ones. It also uses English names and tags. Check **Review** for mixed packs or mods that lack clear clues.
+
+### New imports
+
+Enable **Auto-sort new imports at the root** to sort newly imported mods outside folders while Mod Shelves is running. Finish or discard any pending preview to resume automatic sorting.
+
+### Undo
+
+**Undo all recorded moves** turns off automatic sorting and attempts to restore all recorded paths in the current library, including earlier batches. It skips mods you have since moved elsewhere. Empty folders may remain.
+
+Square Enix prohibits third-party tools. Using them carries account risk.
