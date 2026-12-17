@@ -20,7 +20,7 @@ Mod Shelves works only with Penumbra. Open `/shelves` to see its status. Green m
 https://raw.githubusercontent.com/BlackcodeDotEXE/ModShelves-Release/main/repo.json
 ```
 
-Keep the repository enabled for future updates through Dalamud. If you previously added the local repository at `127.0.0.1:48763`, disable that entry.
+Keep the repository enabled for future updates through Dalamud.
 
 ## Organize your mods
 
