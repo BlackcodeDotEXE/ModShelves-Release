@@ -2,7 +2,7 @@
 
 Mod Shelves sorts mods into virtual folders in Penumbra’s **Mods** tab. It keeps your mod files in place and leaves collections, priorities and enabled states unchanged.
 
-**By BlackcodeDotExe · Version 1.2.0 · Dalamud API 15 · Requires Penumbra**
+**By BlackcodeDotExe · Version 1.3.0 · Dalamud API 15 · Requires Penumbra**
 
 This build is experimental. The sorting rules have been tested with sample mods. In-game testing is still pending. Back up your Penumbra configuration before applying changes.
 
@@ -57,3 +57,11 @@ Model targets take priority over texture paths. Names and tags provide additiona
 In a manual preview, **Google mod name** opens a browser search for that mod on Google. Only clicking the button sends the name. Check the creator's compatibility notes, then use **Male**, **Female** or **Unisex** on an Uncertain row before applying. These choices affect this preview. A later scan that includes existing folders can propose a different placement. Review rows also offer search.
 
 To migrate older folders, enable **Include mods already in folders in manual preview** and run **Preview**. Check all proposed changes before applying, since custom folders are included too.
+
+## Changed Items and Complete Outfits in 1.3
+
+Open `/shelves` and select **Rescan Review** to preview new matches in **Organized → Review** only. You can leave the existing folders checkbox off. Check the proposed moves and select **Apply preview**. Unresolved mods stay in Review.
+
+Mod Shelves matches Penumbra’s Changed Items names to the game’s equipment slots. A top and legs together go to **Gear → Male, Female, Unisex or Uncertain → Complete Outfits**, even with accessories. A top with a necklace stays in Tops. A necklace alone goes to Accessories → Necklaces. Other combinations of clothing slots stay in Outfits.
+
+The scan includes disabled options. Different options may replace different slots. Item names alone cannot reliably identify a body type, so use the preview buttons for uncertain fits. Unmatched names, unavailable item data and language differences can limit detection. The plugin still uses file paths, tags and names.
