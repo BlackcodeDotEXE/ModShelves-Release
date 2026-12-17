@@ -2,7 +2,7 @@
 
 Mod Shelves sorts mods into virtual folders in Penumbra’s **Mods** tab. It keeps your mod files in place and leaves collections, priorities and enabled states unchanged.
 
-**By BlackcodeDotExe · Version 1.1.1 · Dalamud API 15 · Requires Penumbra**
+**By BlackcodeDotExe · Version 1.2.0 · Dalamud API 15 · Requires Penumbra**
 
 This build is experimental. The sorting rules have been tested with sample mods. In-game testing is still pending. Back up your Penumbra configuration before applying changes.
 
@@ -47,3 +47,13 @@ Enable **Auto-sort new imports at the root** to sort newly imported mods outside
 **Undo all recorded moves** turns off automatic sorting and attempts to restore all recorded paths in the current library, including earlier batches. It skips mods you have since moved elsewhere. Empty folders may remain.
 
 Square Enix prohibits third-party tools. Using them carries account risk.
+
+## Body and clothing sections in 1.2
+
+Look under **Organized → Character → Body** or **Organized → Gear** for Male, Female, Unisex and Uncertain sections. Clothing retains its slot, for example **Gear → Female → Tops**. Tattoos also get these sections. Weapons keep their existing folder.
+
+Model targets take priority over texture paths. Names and tags provide additional clues. Unisex means the mod appears to support both, possibly through separate options. Shared assets and conflicting descriptions can make the result uncertain.
+
+In a manual preview, **Google mod name** opens a browser search for that mod on Google. Only clicking the button sends the name. Check the creator's compatibility notes, then use **Male**, **Female** or **Unisex** on an Uncertain row before applying. These choices affect this preview. A later scan that includes existing folders can propose a different placement. Review rows also offer search.
+
+To migrate older folders, enable **Include mods already in folders in manual preview** and run **Preview**. Check all proposed changes before applying, since custom folders are included too.
