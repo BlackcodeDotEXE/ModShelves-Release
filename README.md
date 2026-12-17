@@ -2,7 +2,7 @@
 
 Mod Shelves sorts mods into virtual folders in Penumbra’s **Mods** tab. It keeps your mod files in place and leaves collections, priorities and enabled states unchanged.
 
-**Version 1.1.0 · Dalamud API 15 · Requires Penumbra**
+**By BlackcodeDotExe · Version 1.1.1 · Dalamud API 15 · Requires Penumbra**
 
 This build is experimental. The sorting rules have been tested with sample mods. In-game testing is still pending. Back up your Penumbra configuration before applying changes.
 
